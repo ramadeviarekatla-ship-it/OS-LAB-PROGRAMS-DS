@@ -8,4 +8,4 @@ else:
     os.waitpid(pid, 0)
     print("Child process completed")
 cd ~/OS_Practicals/Session03
-python3 system_calls.py
+python3 system_calls.py.
