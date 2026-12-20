@@ -1,0 +1,11 @@
+import os
+print("Parent Process ID:", os.getpid(), flush=True)
+pid = os.fork()
+if pid == 0:
+    print("Child Process ID:", os.getpid())
+    print("Parent of Child:", os.getppid())
+else:
+    os.waitpid(pid, 0)
+    print("Child process completed")
+cd ~/OS_Practicals/Session03
+python3 system_calls.py
